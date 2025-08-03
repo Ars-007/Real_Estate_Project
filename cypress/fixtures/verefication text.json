@@ -1,0 +1,19 @@
+{
+    "errorMsgs": {
+      "firstNameFieldError": "First name required",
+      "lastNameFieldError": "Last name required",
+      "emailFieldError": "Email is required",
+      "passwordFieldError": "Password is required"
+    },
+    "dataFail": {
+      "error": "Input data validation failed"
+    },
+    "dashboard": {
+      "fullName": "art  tt7",
+      "role": "role: user",
+      "username": "Art  007"
+    },
+    "login": {
+      "signInText": "Sign in to Delek Homes"
+    }
+  }

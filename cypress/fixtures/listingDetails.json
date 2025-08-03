@@ -1,0 +1,24 @@
+{
+    "title": "Home Sweet Home",
+    "city": "Caramello",
+    "description": "Test house!",
+    "address": "4790 TopG ct",
+    "zipCode": "52002",
+    "state": "IA",
+    "price": "699990",
+    "bedrooms": "4",
+    "bathrooms": "4",
+    "garage": "2",
+    "sqft": "2081",
+    "lotSize": "6969",
+
+  "listingDetails": [
+      "Asking Price: $ 699,990",
+      "Square Feet: 2081",
+      "Lot Size: 6969",
+      "Garage: 2",
+      "Bedrooms: 4",
+      "Bathrooms: 4",
+      "Realtor: Admin Adminuk"
+    ]
+  }
